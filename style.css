@@ -1,0 +1,243 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: radial-gradient(circle, #f9dfb6 0%, #e8a676 100%);
+    overflow: hidden;
+}
+
+.container {
+    display: flex;
+    width: 90%;
+    max-width: 1100px;
+    height: 600px;
+    position: relative;
+}
+
+.left-section {
+    flex: 1;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.welcome-text {
+    font-size: 3.5rem;
+    color: white;
+    text-shadow: 2px 2px 0px #c07848, -2px -2px 0px #c07848, 2px -2px 0px #c07848, -2px 2px 0px #c07848;
+    margin-top: 20px;
+    margin-left: 20px;
+}
+
+.characters-container {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 80%;
+}
+
+.character {
+    background-color: #ff7e33;
+    position: absolute;
+    border-top-left-radius: 120px;
+    border-top-right-radius: 120px;
+    border: 4px solid #d45913;
+    border-bottom: none;
+    box-shadow: -10px 0 20px rgba(0,0,0,0.05);
+}
+
+.char-big {
+    width: 210px;
+    height: 380px;
+    bottom: -10px;
+    left: 30px;
+    z-index: 1;
+}
+
+.char-medium {
+    width: 190px;
+    height: 330px;
+    bottom: -10px;
+    left: 210px;
+    z-index: 2;
+}
+
+.char-small {
+    width: 170px;
+    height: 240px;
+    bottom: -10px;
+    left: 120px;
+    z-index: 3;
+}
+
+.face {
+    position: relative;
+    width: 100%;
+    height: 150px;
+    margin-top: 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.eyes {
+    display: flex;
+    gap: 15px;
+}
+
+.eye {
+    width: 45px;
+    height: 45px;
+    background: white;
+    border-radius: 50%;
+    border: 3px solid #000;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.pupil {
+    width: 16px;
+    height: 16px;
+    background: black;
+    border-radius: 50%;
+    position: absolute;
+}
+
+.mouth {
+    width: 55px;
+    height: 28px;
+    background: #e63946;
+    border: 3px solid #000;
+    border-bottom-left-radius: 60px;
+    border-bottom-right-radius: 60px;
+    margin-top: 10px;
+}
+
+.right-section {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-card {
+    background: #fdf5eb;
+    padding: 45px 40px;
+    border-radius: 30px;
+    width: 100%;
+    max-width: 400px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+    text-align: center;
+}
+
+.login-card h2 {
+    color: #a8a39d;
+    font-size: 2rem;
+    margin-bottom: 30px;
+    font-weight: bold;
+}
+
+.input-group {
+    position: relative;
+    margin-bottom: 20px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 15px 45px 15px 20px;
+    border: none;
+    border-radius: 15px;
+    background: #fff;
+    font-size: 1rem;
+    box-shadow: inset 0 2px 5px rgba(0,0,0,0.05), 0 4px 10px rgba(0,0,0,0.05);
+    outline: none;
+}
+
+.input-group i {
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #333;
+    font-size: 1.1rem;
+}
+
+.form-options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.85rem;
+    margin-bottom: 25px;
+    padding: 0 5px;
+}
+
+.remember-me {
+    color: #666;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.forgot-pass {
+    color: #000;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn-login {
+    width: 100%;
+    padding: 15px;
+    background: #fca366;
+    border: none;
+    border-radius: 25px;
+    color: white;
+    font-size: 1.2rem;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(252, 163, 102, 0.4);
+    transition: background 0.2s;
+}
+
+.btn-login:hover {
+    background: #e98f53;
+}
+
+.register-text {
+    margin-top: 20px;
+    font-size: 0.9rem;
+    color: #000;
+    font-weight: bold;
+}
+
+.register-text a {
+    color: #666;
+    text-decoration: none;
+}
+
+.social-login {
+    margin-top: 25px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.social-login a {
+    font-size: 1.8rem;
+    text-decoration: none;
+}
+
+.icon-fb { color: #1877f2; }
+.icon-g { color: #ea4335; }
